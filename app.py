@@ -853,7 +853,7 @@ def build_sidebar(df: pd.DataFrame):
         )
 
         st.markdown("---")
-        st.caption("💾 Data source: cleaned_healthcare_data.xlsx")
+        st.caption("💾 Data source: cleaned_healthcare_data.csv")
         st.caption(f"🗃️ {len(df):,} total records")
 
     return page, genders, age_range, conditions, insurances
