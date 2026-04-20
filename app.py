@@ -867,7 +867,7 @@ def main():
     if not os.path.exists(FILE_NAME):
         st.error(
             f"❌ File **{FILE_NAME}** not found.\n\n"
-            "Please ensure the Excel file is in the same directory as `app.py` and re-run."
+            "Please ensure the CSV file exists at that path and re-run."
         )
         st.stop()
 
