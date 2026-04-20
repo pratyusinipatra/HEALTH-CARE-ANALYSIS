@@ -166,7 +166,7 @@ hr { border: 1px solid #e3e8f0; margin: 24px 0; }
 # ─────────────────────────────────────────────────────────────────────
 # CONSTANTS
 # ─────────────────────────────────────────────────────────────────────
-FILE_NAME = r"C:\Users\Acer\Downloads\files\cleaned_healthcare_data.csv"
+FILE_NAME = "cleaned_healthcare_data.csv"
 
 PLOTLY_TEMPLATE = "plotly_white"
 PRIMARY_COLOR   = "#3949ab"
